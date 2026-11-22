@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-04T17:40:08Z",
+ "updated": "2026-11-22T18:20:09Z",
  "rows": [
   {
    "order": 1,
@@ -620,7 +620,7 @@
    "incumbent": true,
    "votes": 140842,
    "reporting": null,
-   "called": false,
+   "called": true,
    "note": ""
   },
   {
