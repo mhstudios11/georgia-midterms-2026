@@ -64,6 +64,16 @@
   .site-nav a[aria-current="page"] .i-line { display: none; }
   @media (max-width: 480px) { .site-nav { gap: 4px; } .site-nav a { padding: 8px 10px; gap: 6px; font-size: 15px; } .site-nav svg { width: 20px; height: 20px; } }
 
+  /* Link to the companion national site */
+  .xlink { display: grid; gap: 4px; max-width: 818px; padding: 16px 20px; border-radius: 16px; background: var(--nav-bg);
+    color: var(--fg); text-decoration: none; border: 1px solid transparent; }
+  .xlink:hover { border-color: var(--nav); }
+  .xlink:focus-visible { outline: 2px solid var(--nav); outline-offset: 2px; }
+  .xlink-kicker { font-size: 12px; color: var(--muted); }
+  .xlink strong { font-size: 18px; font-weight: 600; color: var(--nav); }
+  .xlink strong::after { content: " ↗"; }
+  .xlink-text { font-size: 15px; color: var(--muted); }
+
   /* Filters */
   .filters { display: flex; flex-wrap: wrap; gap: 8px; }
   .filter { font: inherit; font-size: 14px; color: var(--muted); background: var(--panel); border: 1px solid var(--line);
@@ -143,6 +153,12 @@
       <p class="subtitle">What's happened since Georgia voted on November 3: news from the state, reports on the results, and the national picture. Newest first.</p>
     </div>
   </header>
+
+  <a class="xlink" href="https://mhstudios11.github.io/since-the-midterms/" target="_blank" rel="noopener">
+    <span class="xlink-kicker">The national picture</span>
+    <strong>Since the Midterms</strong>
+    <span class="xlink-text">Major U.S. and world news since Election Day, from Congress and the White House to the Iran war.</span>
+  </a>
 
   <div class="filters" role="group" aria-label="Show">
     <button class="filter" type="button" data-tag="all" aria-pressed="true">All</button>
