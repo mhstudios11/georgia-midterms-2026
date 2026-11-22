@@ -1,0 +1,135 @@
+{
+ "updated": "2026-11-22T18:00:00Z",
+ "entries": [
+  {
+   "date": "2026-11-20", "tag": "news",
+   "title": "Georgia's results are official",
+   "text": "Secretary of State Brad Raffensperger certifies the November 3 results, making every win official, including that of his successor, Penny Brown Reynolds. It follows the largest statewide audit in Georgia history, which confirmed the vote counts.",
+   "sources": [
+    {"name": "Rough Draft Atlanta", "url": "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"},
+    {"name": "Donalsonville News", "url": "https://www.donalsonvillenews.com/2026/11/21/its-official-raffensperger-certifies-nov-3-election-results/"},
+    {"name": "Georgia Secretary of State", "url": "https://x.com/GaSecofState/status/2123798710014660682"}
+   ]
+  },
+  {
+   "date": "2026-11-13", "label": "Nov 13–17", "tag": "news",
+   "title": "Counties audit the results",
+   "text": "Counties run post-election audits, checking a sample of paper ballots against the machine count.",
+   "sources": [{"name": "Cobb County", "url": "https://www.cobbcounty.gov/news/unofficial-vs-official-election-results"}]
+  },
+  {
+   "date": "2026-11-09", "tag": "news",
+   "title": "Counties certify their results",
+   "text": "Deadline for all 159 Georgia counties to certify their local results and send them to the state.",
+   "sources": [{"name": "Cobb County", "url": "https://www.cobbcounty.gov/news/unofficial-vs-official-election-results"}]
+  },
+  {
+   "date": "2026-11-06", "tag": "news",
+   "title": "Bottoms names her transition team",
+   "text": "Governor-elect Keisha Lance Bottoms announces \"Georgia's Promise,\" a 10-member transition team co-chaired by Home Depot co-founder Arthur Blank. Her priorities: recruiting agency leaders, reviewing state finances, and working with a Republican state Senate.",
+   "sources": [
+    {"name": "WABE", "url": "https://www.wabe.org/bottoms-announces-transition-team-ahead-of-taking-georgia-office/"},
+    {"name": "Atlanta News First", "url": "https://www.atlantanewsfirst.com/2026/11/06/governor-elect-bottoms-speak-transition-power/"}
+   ]
+  },
+  {
+   "date": "2026-11-04", "tag": "nation",
+   "title": "Democrats win the House and Senate",
+   "text": "Democrats take control of both chambers of Congress.",
+   "sources": [
+    {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/4/democrats-win-control-of-house-and-senate-key-us-midterms-takeaways"},
+    {"name": "Variety", "url": "https://variety.com/2026/politics/news/midterm-election-results-democrats-win-house-senate-1236938473/"}
+   ]
+  },
+  {
+   "date": "2026-11-04", "tag": "news",
+   "title": "Georgia's down-ballot races are called",
+   "text": "Tanya Miller becomes the first woman elected attorney general, and Penny Brown Reynolds the first Black woman elected secretary of state.",
+   "sources": [
+    {"name": "WSB-TV", "url": "https://www.wsbtv.com/news/local/atlanta/georgia-elections-2026-live-updates-polls-open-election-day/ZFRV7BK7YZEK7P4OSGYR7UHJXY/"},
+    {"name": "Georgia Recorder", "url": "https://georgiarecorder.com/2026/11/04/democrats-flip-statewide-offices-up-and-down-the-ballot-in-georgia-state-house-is-in-play/"}
+   ]
+  },
+  {
+   "date": "2026-11-04", "tag": "news",
+   "title": "Democrats take the Public Service Commission",
+   "text": "Democrats win both seats on the ballot, giving them a majority on the board that sets Georgia's power rates for the first time in more than 20 years.",
+   "sources": [
+    {"name": "AJC", "url": "https://www.ajc.com/business/2026/11/democrats-psc/"},
+    {"name": "GPB", "url": "https://www.gpb.org/news/2026/11/04/democrats-take-control-of-georgia-public-service-commission"}
+   ]
+  },
+  {
+   "date": "2026-11-04", "tag": "news",
+   "title": "Democrats flip the Georgia House",
+   "text": "Democrats win a majority in the state House of Representatives. Republicans keep a narrow majority in the state Senate.",
+   "sources": [
+    {"name": "Axios Atlanta", "url": "https://www.axios.com/local/atlanta/2026/11/09/ottoms-georgias-promise-medicaid-expansion-budget-republican-senate"},
+    {"name": "BHFS analysis", "url": "https://www.bhfs.com/wp-content/uploads/2026/11/Georgia-2026-Election-Results-and-Analysis.pdf"}
+   ]
+  },
+  {
+   "date": "2026-11-04", "tag": "report",
+   "title": "About 4.2 million Georgians voted",
+   "text": "Roughly 56% of registered voters cast a ballot, and more than 2.8 million voted early.",
+   "sources": [{"name": "Grady Newsource", "url": "https://gradynewsource.uga.edu/record-voting-nets-democratic-wins-in-biggest-statewide-midterm-races-for-election-2026/"}]
+  },
+  {
+   "date": "2026-11-04", "tag": "report", "unconfirmed": true,
+   "title": "A first statewide sweep since 1994",
+   "text": "Democrats win every statewide constitutional office for the first time since 1994.",
+   "sources": [{"name": "BHFS analysis", "url": "https://www.bhfs.com/wp-content/uploads/2026/11/Georgia-2026-Election-Results-and-Analysis.pdf"}]
+  },
+  {
+   "date": "2026-11-03", "tag": "nation",
+   "title": "Three Black women will serve in the Senate at once",
+   "text": "Juliana Stratton's win in Illinois means three Black women will serve in the U.S. Senate at the same time, for the first time in history.",
+   "sources": [{"name": "CNBC", "url": "https://www.cnbc.com/2026/11/04/2026-midterm-election-results-live-updates.html"}]
+  },
+  {
+   "date": "2026-11-03", "tag": "nation",
+   "title": "Roy Cooper flips North Carolina",
+   "text": "The former governor defeats Michael Whatley for an open Senate seat, becoming the first North Carolina Democrat to win a Senate race since 2008.",
+   "sources": [
+    {"name": "WRAL", "url": "https://www.wral.com/news/nccapitol/us-senate-race-nc-north-carolina-roy-cooper-michael-whatley-midterm-results-november-2026/"},
+    {"name": "Axios", "url": "https://www.axios.com/2026/11/04/nc-senate-results-cooper-whatley"}
+   ]
+  },
+  {
+   "date": "2026-11-03", "tag": "nation", "unconfirmed": true,
+   "title": "Hinojosa unseats Abbott in Texas",
+   "text": "Democrat Gina Hinojosa defeats Gov. Greg Abbott.",
+   "sources": [{"name": "KUT", "url": "https://www.kut.org/texas/2026-11-03/texas-nov-midterm-statewide-election-results"}]
+  },
+  {
+   "date": "2026-11-03", "tag": "nation",
+   "title": "Talarico wins in Texas",
+   "text": "James Talarico defeats Ken Paxton, becoming the first Democrat to win a U.S. Senate race in Texas since 1988 and ending the GOP's 32-year statewide winning streak.",
+   "sources": [
+    {"name": "Houston Public Media", "url": "https://www.houstonpublicmedia.org/articles/news/politics/election-2026/2026/11/03/565938/talarico-paxton-senate-race-texas-results/"},
+    {"name": "NPR", "url": "https://www.npr.org/2026/11/03/g-s1-148943/texas-senate-race-james-talarico"}
+   ]
+  },
+  {
+   "date": "2026-11-03", "tag": "news",
+   "title": "Bottoms makes history",
+   "text": "Keisha Lance Bottoms defeats Rick Jackson to become the first Black woman elected governor of any U.S. state, and the first Democrat to win Georgia's governorship since 1998.",
+   "sources": [
+    {"name": "CBS Atlanta", "url": "https://www.cbsnews.com/atlanta/news/georgia-governor-election-2026-results-rick-jackson-keisha-lance-bottoms/"},
+    {"name": "ABC News", "url": "https://abcnews.com/Politics/georgia-2026-live-midterm-election-results/story?id=136761373"}
+   ]
+  },
+  {
+   "date": "2026-11-03", "time": "~8:00 PM", "tag": "news",
+   "title": "Ossoff wins a second term",
+   "text": "The AP calls the U.S. Senate race for Jon Ossoff over Mike Collins.",
+   "sources": [{"name": "Capital B News", "url": "https://atlanta.capitalbnews.org/georgia-2026-election-results-winners-in-key-races/"}]
+  },
+  {
+   "date": "2026-11-03", "time": "7:00 PM", "tag": "news",
+   "title": "Polls close",
+   "text": "The first results arrive at 7:19 PM, with early votes from 27 of Georgia's 159 counties.",
+   "sources": [{"name": "Georgia Secretary of State", "url": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection"}]
+  }
+ ]
+}

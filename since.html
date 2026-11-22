@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Since Election Day · Georgia Midterms 2026</title>
+<meta name="description" content="A timeline of news, reports and national results since Georgia's November 3, 2026 general election.">
+<link rel="icon" href="peach.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+<style>
+  /* Same tokens and components as the results page (index.html). */
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --fg: #000000; --muted: #5c5c5c; --muted-2: #757575;
+    --line: #d9d9d9; --chip: #ecedef; --nav: #3949ab; --nav-bg: #e8eaf6;
+    --news: #00796b; --report: #7b4fa0; --nation: #455a64;
+    --shadow: drop-shadow(0 16px 16px rgba(12, 12, 13, .1)) drop-shadow(0 4px 2px rgba(12, 12, 13, .05));
+    --font: "DM Sans", -apple-system, "Segoe UI", Roboto, sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 400 14px/normal var(--font); }
+  .wrap { max-width: calc(1148px + 128px); margin-inline: auto; padding-block: 42px 64px;
+    padding-left: max(64px, env(safe-area-inset-left, 0px)); padding-right: max(64px, env(safe-area-inset-right, 0px));
+    display: grid; gap: 40px; }
+  .wrap > *, section > * { min-width: 0; }
+  @media (max-width: 720px) {
+    .wrap { padding-block: 24px 40px; gap: 32px;
+      padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  }
+
+  /* Header */
+  header { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 24px; }
+  .peach { position: relative; width: 40px; height: 41px; }
+  .peach-inner { position: absolute; inset: 11.53% 12.67%; }
+  .peach-img { position: absolute; inset: -19.44% -93.76% -139.47% -93.76%; }
+  .peach-img img { display: block; max-width: none; width: 100%; height: 100%;
+    filter: drop-shadow(0 2px 2px rgba(12, 12, 13, .08)) drop-shadow(0 8px 10px rgba(12, 12, 13, .1)); }
+  .updated { grid-column: 3; grid-row: 1; align-self: center; background: var(--chip); color: var(--muted);
+    font-size: 14px; line-height: 20px; padding: 4px 10px; border-radius: 8px; white-space: nowrap; }
+  .title { grid-column: 1 / -1; display: grid; gap: 8px; }
+  h1 { margin: 0; font-size: 32px; font-weight: 600; text-wrap: balance; }
+  .subtitle { margin: 0; color: var(--muted); font-size: 18px; line-height: 30px; }
+  @media (max-width: 720px) {
+    h1 { font-size: 28px; }
+    .subtitle { font-size: 16px; line-height: 24px; }
+    .updated { font-size: 12px; line-height: 18px; padding: 3px 8px; }
+  }
+
+  /* Top-level navigation: the current page gets the tinted box and a filled icon. */
+  .site-nav { grid-column: 2; grid-row: 1; display: flex; flex-wrap: wrap; gap: 8px 16px; }
+  /* Too narrow for the peach, nav and chip in one row: the nav takes the full second row. */
+  @media (max-width: 720px) { header { gap: 16px; } .site-nav { grid-column: 1 / -1; grid-row: 2; } }
+  .site-nav a { display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border-radius: 12px;
+    color: var(--nav); font-size: 17px; text-decoration: none; }
+  .site-nav a:hover { background: rgba(57, 73, 171, .06); }
+  .site-nav a:focus-visible { outline: 2px solid var(--nav); outline-offset: 2px; }
+  .site-nav a[aria-current="page"] { background: var(--nav-bg); }
+  .site-nav svg { width: 24px; height: 24px; flex: none; }
+  .site-nav .i-fill { display: none; }
+  .site-nav a[aria-current="page"] .i-fill { display: inline; }
+  .site-nav a[aria-current="page"] .i-line { display: none; }
+  @media (max-width: 480px) { .site-nav { gap: 4px; } .site-nav a { padding: 8px 10px; gap: 6px; font-size: 15px; } .site-nav svg { width: 20px; height: 20px; } }
+
+  /* Filters */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .filter { font: inherit; font-size: 14px; color: var(--muted); background: var(--panel); border: 1px solid var(--line);
+    border-radius: 16px; padding: 6px 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+  .filter:hover { border-color: var(--muted-2); }
+  .filter:focus-visible { outline: 2px solid var(--nav); outline-offset: 2px; }
+  .filter[aria-pressed="true"] { background: var(--fg); border-color: var(--fg); color: #fff; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+  .dot.news { background: var(--news); } .dot.report { background: var(--report); } .dot.nation { background: var(--nation); }
+
+  /* Timeline: one day per section, entries hang off a rail. */
+  .timeline { display: grid; gap: 40px; }
+  .day { display: grid; gap: 16px; }
+  .day h2 { margin: 0; font-size: 21px; font-weight: 600; }
+  .day h2 span { color: var(--muted); font-weight: 400; }
+  .entries { display: grid; gap: 16px; padding-left: 28px; position: relative; }
+  .entries::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--line); border-radius: 2px; }
+  .entry { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; filter: var(--shadow);
+    padding: 16px 16px 24px; display: grid; gap: 10px; max-width: 818px; }
+  .entry::before { content: ""; position: absolute; left: -27px; top: 22px; width: 12px; height: 12px; border-radius: 50%;
+    background: var(--entry-color); box-shadow: 0 0 0 4px var(--bg); }
+  .entry.news { --entry-color: var(--news); } .entry.report { --entry-color: var(--report); } .entry.nation { --entry-color: var(--nation); }
+  .entry.upcoming { background: transparent; border-style: dashed; border-color: var(--muted-2); filter: none; }
+  .entry.upcoming::before { background: var(--bg); border: 2px solid var(--entry-color); }
+  .entry-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .tag { border: 1px solid currentColor; border-radius: 16px; padding: 3px 10px; font-size: 12px; color: var(--entry-color); white-space: nowrap; }
+  .when { color: var(--muted); font-size: 12px; }
+  .entry h3 { margin: 0; font-size: 18px; font-weight: 600; text-wrap: balance; }
+  .entry p { margin: 0; font-size: 16px; line-height: 24px; color: #2b2b2b; }
+  .sources { font-size: 12px; color: var(--muted); }
+  .sources a { color: var(--muted); text-underline-offset: 2px; }
+  .sources a:hover { color: var(--fg); }
+  .empty { color: var(--muted); font-size: 16px; }
+  @media (max-width: 480px) {
+    .entries { padding-left: 22px; }
+    .entries::before { left: 5px; }
+    .entry::before { left: -22px; }
+    .entry p { font-size: 15px; }
+  }
+
+  footer { color: var(--muted); font-size: 12px; line-height: 18px; max-width: 818px; }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="peach" aria-hidden="true">
+      <div class="peach-inner"><div class="peach-img"><img src="peach.svg" alt=""></div></div>
+    </div>
+    <div class="updated" id="stamp">Loading…</div>
+    <nav class="site-nav" aria-label="Pages">
+      <a href="./">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="i-line" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+          <path class="i-fill" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" fill="currentColor" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+        </svg>
+        Midterms 2026
+      </a>
+      <a href="since.html" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <g class="i-line" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>
+            <path d="M12 12.2l.82 2.27 2.41.08-1.9 1.48.67 2.32L12 17l-2 1.35.67-2.32-1.9-1.48 2.41-.08Z" stroke-width="1.2"/>
+          </g>
+          <g class="i-fill">
+            <path d="M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+            <rect x="3" y="4.5" width="18" height="16.5" rx="2.5" fill="currentColor"/>
+            <path d="M12 11.8l.95 2.6 2.77.1-2.18 1.7.77 2.66L12 17.3l-2.31 1.56.77-2.66-2.18-1.7 2.77-.1Z" fill="#fff"/>
+          </g>
+        </svg>
+        Since Election Day
+      </a>
+    </nav>
+    <div class="title">
+      <h1>Since Election Day</h1>
+      <p class="subtitle">What's happened since Georgia voted on November 3: news from the state, reports on the results, and the national picture. Newest first.</p>
+    </div>
+  </header>
+
+  <div class="filters" role="group" aria-label="Show">
+    <button class="filter" type="button" data-tag="all" aria-pressed="true">All</button>
+    <button class="filter" type="button" data-tag="news" aria-pressed="false"><span class="dot news"></span>News</button>
+    <button class="filter" type="button" data-tag="report" aria-pressed="false"><span class="dot report"></span>Reports</button>
+    <button class="filter" type="button" data-tag="nation" aria-pressed="false"><span class="dot nation"></span>Across the country</button>
+  </div>
+
+  <div class="timeline" id="timeline" aria-live="polite"></div>
+
+  <footer>
+    <p>Every entry links to its sources. Results are unofficial until the Georgia Secretary of State certifies them.</p>
+  </footer>
+</div>
+
+<script>
+  const TAGS = {news: 'News', report: 'Report', nation: 'Across the country'};
+  const $ = (id) => document.getElementById(id);
+  const mk = (tag, cls, text) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  };
+  // Dates are calendar days in Georgia, so parse them at noon UTC to avoid slipping a day.
+  const day = (iso) => new Date(iso + 'T12:00:00Z');
+  const fmtDay = (d) => d.toLocaleDateString('en-US', {timeZone: 'UTC', month: 'short', day: 'numeric'});
+  const fmtWeekday = (d) => d.toLocaleDateString('en-US', {timeZone: 'UTC', weekday: 'long'});
+
+  let entries = [];
+  let filter = 'all';
+
+  function entryCard(e) {
+    const card = mk('article', 'entry ' + e.tag + (e.upcoming ? ' upcoming' : ''));
+    const top = mk('div', 'entry-top');
+    top.append(mk('span', 'tag', e.upcoming ? 'Upcoming' : TAGS[e.tag]));
+    if (e.time) top.append(mk('span', 'when', e.time + ' ET'));
+    card.append(top, mk('h3', null, e.title), mk('p', null, e.text));
+    if (e.sources && e.sources.length) {
+      const src = mk('div', 'sources', e.sources.length > 1 ? 'Sources: ' : 'Source: ');
+      e.sources.forEach((s, i) => {
+        if (i) src.append(' · ');
+        const a = mk('a', null, s.name);
+        a.href = s.url;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        src.append(a);
+      });
+      card.append(src);
+    }
+    return card;
+  }
+
+  function render() {
+    const shown = entries.filter((e) => filter === 'all' || e.tag === filter);
+    const groups = new Map();
+    for (const e of shown) {
+      const key = e.upcoming ? 'upcoming' : e.date + (e.label || '');
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(e);
+    }
+    const sections = [...groups.values()].map((list) => {
+      const first = list[0], d = day(first.date);
+      const sec = mk('section', 'day');
+      const h = mk('h2');
+      if (first.upcoming) h.append('Upcoming');
+      else if (first.label) h.append(first.label);
+      else h.append(fmtWeekday(d) + ', ', mk('span', null, fmtDay(d)));
+      const list_ = mk('div', 'entries');
+      list_.append(...list.map(entryCard));
+      sec.append(h, list_);
+      return sec;
+    });
+    $('timeline').replaceChildren(...(sections.length ? sections : [mk('p', 'empty', 'Nothing in this category yet.')]));
+  }
+
+  document.querySelectorAll('.filter').forEach((b) => b.addEventListener('click', () => {
+    filter = b.dataset.tag;
+    document.querySelectorAll('.filter').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    render();
+  }));
+
+  fetch('timeline.json?t=' + Date.now(), {cache: 'no-store'})
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((data) => {
+      // Entries with only one source so far stay off the page until they're confirmed.
+      entries = data.entries.filter((e) => !e.unconfirmed)
+        .sort((a, b) => (b.upcoming === true) - (a.upcoming === true) || b.date.localeCompare(a.date));
+      $('stamp').textContent = 'Updated ' + new Date(data.updated).toLocaleString('en-US', {
+        timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'
+      }) + ' ET';
+      render();
+    })
+    .catch(() => {
+      $('stamp').textContent = "Couldn't load the timeline.";
+      $('timeline').replaceChildren(mk('p', 'empty', "The timeline didn't load. Try refreshing the page."));
+    });
+</script>
+</body>
+</html>
